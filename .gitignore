@@ -1,0 +1,17 @@
+# Data (do NOT commit — large + licensed; users download from Kaggle)
+data/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
