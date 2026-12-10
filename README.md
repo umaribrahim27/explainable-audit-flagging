@@ -1,5 +1,7 @@
 # Explainable AI for Financial-Audit Flagging
 
+> Semester project for an Explainable AI course. Uploaded to GitHub on 17 June 2026.
+
 A small research prototype: flag transactions that warrant auditor review, and
 **justify every flag** with SHAP and LIME so the decision is traceable rather than
 black-box. Evaluated under a temporal (out-of-domain proxy) split and judged on
