@@ -1,6 +1,6 @@
 # Explainable AI for Financial-Audit Flagging
 
-> Semester project for an Explainable AI course. Uploaded to GitHub on 17 June 2026.
+> Self-directed project, built in June 2026 alongside my internship to learn explainable AI for financial audit: SHAP vs LIME, evaluation on rare events (PR-AUC), and out-of-domain testing. Uploaded to GitHub on 17 June 2026.
 
 A small research prototype: flag transactions that warrant auditor review, and
 **justify every flag** with SHAP and LIME so the decision is traceable rather than
